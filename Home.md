@@ -1,5 +1,8 @@
 To start using the Padelquest, you'll need an API key, which can be obtained by signing up on our [RapidAPI](https://rapidapi.com/MarcOrfilaCarreras/api/padelquest1) page. With your API key in hand, you gain access to all available endpoints and features. Explore our documentation to find the right endpoints for your needs, and start building exciting applications that leverage the power of padel competition data.
 
+<details open>
+<summary>Version 1</summary>
+
 #### Competitions
 - [Competitions][get-competitions]
 - [Competition][get-competition]
@@ -17,6 +20,8 @@ To start using the Padelquest, you'll need an API key, which can be obtained by 
 - [Referees][get-tournament-referees]
 - [Results][get-tournament-results]
 - [Image][get-tournament-image]
+
+</details>
 
 [get-competitions]: https://github.com/MarcOrfilaCarreras/padelquest/wiki/Get-competitions
 [get-competition]: https://github.com/MarcOrfilaCarreras/padelquest/wiki/Get-competition

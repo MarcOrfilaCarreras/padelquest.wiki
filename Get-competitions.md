@@ -1,4 +1,3 @@
-# Get competitions
 This endpoint returns a list of all competitions.
 
 ## URL

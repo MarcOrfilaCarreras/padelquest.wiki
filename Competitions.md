@@ -1,0 +1,1 @@
+Welcome to the Competitions page of Padelquest! Retrieve information about all competitions, access detailed data for a specific competition, search for players participating in a competition, or stay updated with the latest rankings.
